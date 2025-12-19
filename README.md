@@ -1,7 +1,7 @@
 <!-- Profile Header with Banner -->
 <div align="center">
   <img src="https://i.ibb.co/VpPvbfWJ/banner-1.png" alt="Profile Banner" width="100%">
-  <h1>MD. Arifur Rahman Sajid</h1>
+  <h1>Md. Rubait Islam Rumon</h1>
   <h3>Full Stack Developer | Machine Learning Engineer</h3>
   <p>📍 Dhaka, Bangladesh | 📧 arifursajid3456@gmail.com</p>
 </div>
